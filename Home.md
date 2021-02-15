@@ -3,10 +3,10 @@ Welcome to the TTS Ebook Reader
 # TTS Ebook Reader
 'TTS Ebook Reader' is a Chrome extension powered by Google Text to Speech Engine, turns your favorite ebook into an audible book, you can enjoy listening while reading the book.
 It supports the following popular ebook sites:
-* Amazon Kindle Reader
-* Google Play
-* Overdrive Libraries
-* Scribd
+* Google Play Books: https://play.google.com/books
+* Kindle Cloud Reader Books: https://read.amazon.com
+* Overdrive Libraries: https://www.overdrive.com/account/libraries
+* Scribd Books: https://www.scribd.com/books
 
 ## Features
 'TTS Book Reader' reads your ebook with a single click
