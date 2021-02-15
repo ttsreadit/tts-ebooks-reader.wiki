@@ -13,7 +13,7 @@ Welcome to the February release of 'TTS Ebook Reader'. Hope you enjoy it:
 1. When your ebook is loaded, 'TTS Ebook Reader' shows a toolbox on the left side of page
 1. Click 'Play' button to start listening
 1. Click 'Expand' arrow for full toolbox control, such as previous/next page, previous/next sentence
-![alt reading control](https://github.com/ttsreadit/tts-ebooks-reader/blob/main/images/wiki.toolbox.png)
+![alt reading control](https://github.com/ttsreadit/tts-ebooks-reader/blob/main/images/wiki.toolbox.png =200)
 
 ### <a name="open-popup-window">Open Popup Window</a>
 1. Launch your Chrome browser, locate 'TTS Ebook Reader' extension icon on the top right corner of Chrome browser
