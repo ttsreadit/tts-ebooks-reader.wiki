@@ -13,7 +13,8 @@ Welcome to the February release of 'TTS Ebook Reader'. Hope you enjoy it:
 1. When your ebook is loaded, 'TTS Ebook Reader' shows a toolbox on the left side of page
 1. Click 'Play' button to start listening
 1. Click 'Expand' arrow for full toolbox control, such as previous/next page, previous/next sentence
-![alt reading control](https://github.com/ttsreadit/tts-ebooks-reader/blob/main/images/wiki.toolbox.png | width=200)
+
+    <img src="https://github.com/ttsreadit/tts-ebooks-reader/blob/main/images/wiki.toolbox.png" width="400"/>
 
 ### <a name="open-popup-window">Open Popup Window</a>
 1. Launch your Chrome browser, locate 'TTS Ebook Reader' extension icon on the top right corner of Chrome browser
@@ -23,10 +24,10 @@ Welcome to the February release of 'TTS Ebook Reader'. Hope you enjoy it:
     1. Continue listening the ebooks
     1. Change your book's reading language and voice
     1. Remove your book from reading history
-![alt popup ebooks](https://github.com/ttsreadit/tts-ebooks-reader/blob/main/images/wiki.popup.books.png)
+    <img src="https://github.com/ttsreadit/tts-ebooks-reader/blob/main/images/wiki.popup.books.png" width="400"/>
 1. "Settings" tab shows your configuration options
     1. You can select the UI theme
     1. You can change reading volume/speed
     1. You can manage your default reading voice/dialect for languages
-![alt popup settings](https://github.com/ttsreadit/tts-ebooks-reader/blob/main/images/wiki.popup.settings.png)
+    <img src="https://github.com/ttsreadit/tts-ebooks-reader/blob/main/images/wiki.popup.settings.png" width="400"/>
 
